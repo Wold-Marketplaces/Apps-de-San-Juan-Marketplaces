@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Ciudades de San Juan Marketplaces</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    }
+    body {
+      background: linear-gradient(135deg, #3a1c71 0%, #d76d77 100%);
+      color: #fff;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+    }
+    header {
+      margin: 2rem 0 1rem 0;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 0.5rem;
+      letter-spacing: 1px;
+    }
+    header p {
+      font-size: 1.1rem;
+      opacity: 0.9;
+      margin-bottom: 1.5rem;
+    }
+    .market-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      max-width: 1200px;
+      gap: 2rem;
+      margin: 1rem;
+      padding: 1rem;
+    }
+    .market-card {
+      background: #fff;
+      color: #222;
+      border-radius: 18px;
+      width: 320px;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.18);
+      transition: transform 0.2s, box-shadow 0.2s;
+      text-decoration: none;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      position: relative;
+    }
+    .market-card:hover {
+      transform: translateY(-8px) scale(1.03);
+      box-shadow: 0 8px 32px rgba(42,157,143,0.25);
+    }
+    .card-logo {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      background: #f59e0b;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 4rem;
+      color: #fff;
+      margin: 1.5rem auto 0.5rem auto;
+      box-shadow: 0 2px 12px rgba(245,158,11,0.18);
+    }
+    .market-card.cordoba .card-logo {
+      background: linear-gradient(135deg, #6366f1 0%, #38bdf8 100%);
+    }
+    .market-card.carlospaz .card-logo {
+      background: linear-gradient(135deg, #fbbf24 0%, #f87171 100%);
+    }
+    .market-card.riocuarto .card-logo {
+      background: linear-gradient(135deg, #34d399 0%, #10b981 100%);
+    }
+    .market-card.villamaria .card-logo {
+      background: linear-gradient(135deg, #f43f5e 0%, #f59e42 100%);
+    }
+    .market-card.sanfrancisco .card-logo {
+      background: linear-gradient(135deg, #0ea5e9 0%, #2563eb 100%);
+    }
+    .market-card.altagracia .card-logo {
+      background: linear-gradient(135deg, #f472b6 0%, #a78bfa 100%);
+    }
+    .market-card.jesusmaria .card-logo {
+      background: linear-gradient(135deg, #f59e0b 0%, #ea580c 100%);
+    }
+    .market-card.lacalera .card-logo {
+      background: linear-gradient(135deg, #38bdf8 0%, #818cf8 100%);
+    }
+    .market-card.cosquin .card-logo {
+      background: linear-gradient(135deg, #f87171 0%, #fbbf24 100%);
+    }
+    .market-card.villaallende .card-logo {
+      background: linear-gradient(135deg, #10b981 0%, #6366f1 100%);
+    }
+    .market-card h2 {
+      font-size: 1.4rem;
+      margin-bottom: 0.2rem;
+      text-align: center;
+    }
+    .market-card p {
+      font-size: 1rem;
+      margin: 0.5rem 1rem 1rem 1rem;
+      text-align: center;
+      line-height: 1.4;
+    }
+    .card-link {
+      font-weight: bold;
+      color: #2a9d8f;
+      text-decoration: none;
+      margin-bottom: 1.2rem;
+      transition: color 0.2s;
+      display: inline-block;
+    }
+    .card-link:hover {
+      color: #f59e0b;
+      text-decoration: underline;
+    }
+    @media (max-width: 800px) {
+      .market-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 1.5rem;
+      }
+      .market-card {
+        width: 90vw;
+        max-width: 350px;
+      }
+    }
+    footer {
+      margin: 2rem 0 1rem 0;
+      font-size: 1rem;
+      opacity: 0.8;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1><i class="fas fa-city"></i> Ciudades de San Juan Marketplaces</h1>
+    <p>Explora y apoya los comercios locales de cada departamento de San Juan.<br>Haz clic en el logo para abrir el APK (añade los enlaces de MediaFire después).</p>
+  </header>
+  <div class="market-container">
+    <!-- Albardón -->
+    <a href="https://www.mediafire.com/file/7gty5ujwe2h5imn/Albard%25C3%25B3n_Market.apk/file" data-city="Albardón" class="market-card albardon" target="_blank" rel="noopener noreferrer">
+      <div class="card-logo" style="background: linear-gradient(135deg, #f59e0b 0%, #ea580c 100%);"><i class="fas fa-wheat-awn"></i></div>
+      <h2>Albardón</h2>
+      <p>Marketplace de Albardón.</p>
+      <span class="card-link">Añadir enlace de MediaFire &rarr;</span>
+    </a>
+    <!-- Calingasta -->
+    <a href="https://www.mediafire.com/file/086mvedtmlhizkt/Calingasta_Market.apk/file" data-city="Calingasta" class="market-card calingasta" target="_blank" rel="noopener noreferrer">
+      <div class="card-logo" style="background: linear-gradient(135deg, #f59e0b 0%, #38bdf8 100%);"><i class="fas fa-mountain"></i></div>
+      <h2>Calingasta</h2>
+      <p>Marketplace de Calingasta.</p>
+      <span class="card-link">Añadir enlace de MediaFire &rarr;</span>
+    </a>
+    <!-- Caucete -->
+    <a href="https://www.mediafire.com/file/ke9das3px2lslmz/Caucete_Market.apk/file" data-city="Caucete" class="market-card caucete" target="_blank" rel="noopener noreferrer">
+      <div class="card-logo" style="background: linear-gradient(135deg, #f87171 0%, #fbbf24 100%);"><i class="fas fa-wine-bottle"></i></div>
+      <h2>Caucete</h2>
+      <p>Marketplace de Caucete.</p>
+      <span class="card-link">Añadir enlace de MediaFire &rarr;</span>
+    </a>
+    <!-- Chimbas -->
+    <a href="https://www.mediafire.com/file/c0umdb43pv1x72y/Chimbas_Market.apk/file" data-city="Chimbas" class="market-card chimbas" target="_blank" rel="noopener noreferrer">
+      <div class="card-logo" style="background: linear-gradient(135deg, #0ea5e9 0%, #2563eb 100%);"><i class="fas fa-building-circle-arrow-right"></i></div>
+      <h2>Chimbas</h2>
+      <p>Marketplace de Chimbas.</p>
+      <span class="card-link">Añadir enlace de MediaFire &rarr;</span>
+    </a>
+    <!-- Jáchal -->
+    <a href="https://www.mediafire.com/file/3x9czomio1mk68d/J%25C3%25A1chal_Market.apk/file" data-city="Jáchal" class="market-card jachal" target="_blank" rel="noopener noreferrer">
+      <div class="card-logo" style="background: linear-gradient(135deg, #f43f5e 0%, #f59e42 100%);"><i class="fas fa-tractor"></i></div>
+      <h2>Jáchal</h2>
+      <p>Marketplace de Jáchal.</p>
+      <span class="card-link">Añadir enlace de MediaFire &rarr;</span>
+    </a>
+    <!-- Pocito -->
+    <a href="https://www.mediafire.com/file/zwvdzul0u5kx7fo/Pocito_Market.apk/file" data-city="Pocito" class="market-card pocito" target="_blank" rel="noopener noreferrer">
+      <div class="card-logo" style="background: linear-gradient(135deg, #f472b6 0%, #a78bfa 100%);"><i class="fas fa-seedling"></i></div>
+      <h2>Pocito</h2>
+      <p>Marketplace de Pocito.</p>
+      <span class="card-link">Añadir enlace de MediaFire &rarr;</span>
+    </a>
+    <!-- Rawson -->
+    <a href="https://www.mediafire.com/file/ahj4hhtaz6io49q/Rawson_Market.apk/file" data-city="Rawson" class="market-card rawson" target="_blank" rel="noopener noreferrer">
+      <div class="card-logo" style="background: linear-gradient(135deg, #f87171 0%, #fbbf24 100%);"><i class="fas fa-store"></i></div>
+      <h2>Rawson</h2>
+      <p>Marketplace de Rawson.</p>
+      <span class="card-link">Añadir enlace de MediaFire &rarr;</span>
+    </a>
+    <!-- Rivadavia -->
+    <a href="https://www.mediafire.com/file/alnh28xa7fbmh4x/Rivadavia_Market.apk/file" data-city="Rivadavia" class="market-card rivadavia" target="_blank" rel="noopener noreferrer">
+      <div class="card-logo" style="background: linear-gradient(135deg, #10b981 0%, #6366f1 100%);"><i class="fas fa-industry"></i></div>
+      <h2>Rivadavia</h2>
+      <p>Marketplace de Rivadavia.</p>
+      <span class="card-link">Añadir enlace de MediaFire &rarr;</span>
+    </a>
+    <!-- San Juan Capital -->
+    <a href="https://www.mediafire.com/file/d4n3lxl7bc3nve4/San_Juan_Capital_Market.apk/file" data-city="San Juan Capital" class="market-card sanjuancapital" target="_blank" rel="noopener noreferrer">
+      <div class="card-logo" style="background: linear-gradient(135deg, #6366f1 0%, #38bdf8 100%);"><i class="fas fa-landmark"></i></div>
+      <h2>San Juan Capital</h2>
+      <p>Marketplace de la capital provincial.</p>
+      <span class="card-link">Añadir enlace de MediaFire &rarr;</span>
+    </a>
+    <!-- Santa Lucía -->
+    <a href="https://www.mediafire.com/file/drcfa0y57g5qal2/Santa_Luc%25C3%25ADa_Market.apk/file" data-city="Santa Lucía" class="market-card santalucia" target="_blank" rel="noopener noreferrer">
+      <div class="card-logo" style="background: linear-gradient(135deg, #38bdf8 0%, #818cf8 100%);"><i class="fas fa-church"></i></div>
+      <h2>Santa Lucía</h2>
+      <p>Marketplace de Santa Lucía.</p>
+      <span class="card-link">Añadir enlace de MediaFire &rarr;</span>
+    </a>
+    <!-- Valle Fértil -->
+    <a href="https://www.mediafire.com/file/5hpand3y2zwldhz/Valle_F%25C3%25A9rtil_Market.apk/file" data-city="Valle Fértil" class="market-card vallefertil" target="_blank" rel="noopener noreferrer">
+      <div class="card-logo" style="background: linear-gradient(135deg, #fbbf24 0%, #f87171 100%);"><i class="fas fa-leaf"></i></div>
+      <h2>Valle Fértil</h2>
+      <p>Marketplace de Valle Fértil.</p>
+      <span class="card-link">Añadir enlace de MediaFire &rarr;</span>
+    </a>
+    <!-- Zonda -->
+    <a href="https://www.mediafire.com/file/q3ccq23amdsodl3/Zonda_Market.apk/file" data-city="Zonda" class="market-card zonda" target="_blank" rel="noopener noreferrer">
+      <div class="card-logo" style="background: linear-gradient(135deg, #34d399 0%, #10b981 100%);"><i class="fas fa-wind"></i></div>
+      <h2>Zonda</h2>
+      <p>Marketplace de Zonda.</p>
+      <span class="card-link">Añadir enlace de MediaFire &rarr;</span>
+    </a>
+  </div>
+  <footer>
+    &copy; 2025 Ciudades de San Juan Marketplaces. Fomentando el comercio local en la provincia de San Juan.
+  </footer>
+</body>
+</html>
